@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Connection: Note that moving a Jetpack plan is an additional step when transferring connection ownership, and link to the support doc on transferring a plan.
+- Connection: Tell administrators when the connection owner is no longer an administrator, and let them take over the connection where the site allows it.
 - Site Health: Add Jetpack connection details to the Info tab and the copied site info report.
 
 ### Changed
