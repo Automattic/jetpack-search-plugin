@@ -52,6 +52,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Fix the Learn more, Manage and Connect buttons on recommendation cards, which did nothing.
 - My Jetpack: Fix the Overview showing a product's old status after a feature is switched on or off on the Features tab.
 - My Jetpack: Fix the Security and Growth filters on the Features tab showing no features.
+- My Jetpack: Give each purchase page a heading for screen readers.
 - My Jetpack: Keep the purchase buttons in line on the Search upgrade page when prices cannot be loaded.
 - My Jetpack: Show the manual-install notice and disable the install buttons on product pricing pages when the site cannot install plugins.
 - My Jetpack: Show what went wrong and let users retry when the onboarding connection to WordPress.com fails.
