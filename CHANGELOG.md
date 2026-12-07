@@ -44,6 +44,7 @@ This is an alpha version! The changes listed here are not final.
 - Footer: Show the Features link to administrators only.
 - Format numbers in the site's full locale, so Traditional Chinese sites read 萬 instead of 万.
 - Hide the "Use license key" link where it can't be used, such as in Offline Mode.
+- Load the post counts for pricing and the dashboard much faster on sites with many posts.
 - Load the Search block styles only on pages that show the blocks, on sites that turn off on-demand block assets.
 - My Jetpack: Announce the same connection status on the header's account button as in its panel, and read that status first when the panel opens from the keyboard.
 - My Jetpack: Don't install a product's plugin when plugin installs are turned off or the user can't install plugins.
