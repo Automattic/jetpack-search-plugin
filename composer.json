@@ -13,7 +13,7 @@
 		"automattic/jetpack-search": "^8.4.6",
 		"automattic/jetpack-stats": "^0.27.0",
 		"automattic/jetpack-status": "^7.1.2",
-		"automattic/jetpack-sync": "^5.7.3"
+		"automattic/jetpack-sync": "^5.8.0-alpha"
 	},
 	"require-dev": {
 		"automattic/phpunit-select-config": "^1.0.12",
