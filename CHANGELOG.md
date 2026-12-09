@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [8.1.0-alpha] - unreleased
+## [9.0.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
 
@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - Abilities: Make the Stats abilities available to AI agents by default. Return false from the jetpack_wp_abilities_enabled filter in an mu-plugin to turn them off.
 - Connection: Offer to transfer ownership when deleting the connection owner from the Users screen.
 - Dashboard: Switch between My Jetpack and the Search dashboard without a page load.
+- General: Update minimum WordPress version to 7.1, tested up to 7.2.
 - My Jetpack: Call the header's connection panel and its button "Jetpack Connection", without repeating it in the button's name during a connection error.
 - My Jetpack: Highlight expiring and expired plans in the account panel under your avatar, list them first with a renew link, and show other plans as active until their renewal date.
 - My Jetpack: On sites with Jetpack Pro, replace "Purchase a plan" with "Upgrade to Complete", which goes straight to checkout.
@@ -517,7 +518,7 @@ This is an alpha version! The changes listed here are not final.
 
 [1.1.0-beta]: https://github.com/Automattic/jetpack-search-plugin/compare/1.0.0...1.1.0-beta
 [1.2.0-beta]: https://github.com/Automattic/jetpack-search-plugin/compare/1.1.0...1.2.0-beta
-[8.1.0-alpha]: https://github.com/Automattic/jetpack-search-plugin/compare/8.0.0...8.1.0-alpha
+[9.0.0-alpha]: https://github.com/Automattic/jetpack-search-plugin/compare/8.0.0...9.0.0-alpha
 [8.0.0]: https://github.com/Automattic/jetpack-search-plugin/compare/7.1.0...8.0.0
 [7.1.0]: https://github.com/Automattic/jetpack-search-plugin/compare/7.0.1...7.1.0
 [7.0.1]: https://github.com/Automattic/jetpack-search-plugin/compare/7.0.0...7.0.1
