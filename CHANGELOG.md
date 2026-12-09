@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Security
+- Classic and Inline Search: Only search post types that are searchable when a search is filtered by post type.
+
 ### Added
 - Connection: Note that moving a Jetpack plan is an additional step when transferring connection ownership, and link to the support doc on transferring a plan.
 - Connection: Tell administrators when the connection owner is no longer an administrator, and let them take over the connection where the site allows it.
@@ -72,6 +75,7 @@ This is an alpha version! The changes listed here are not final.
 - Stats: Count visitors who have not made a consent choice on opt-out sites when a performance plugin delays the WP Consent API script.
 - Stats: On sites running the WP Consent API, count AMP views only after the visitor allows statistics in an AMP consent banner. AMP pages without one, AMP pages not rendered by the AMP plugin, and Web Stories are no longer counted there.
 - Stop the upgrade screen from briefly offering Jetpack Complete before Jetpack Pro.
+- Suggestions: Only show and follow search suggestions that link to an http(s) URL.
 
 ## [8.0.0] - 2026-11-04
 ### Added
