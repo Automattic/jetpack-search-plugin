@@ -44,6 +44,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
 - Connection: Show clearer messages when the connect request to your site fails, for example because its REST API is disabled or a PHP error broke the response.
 - Connection: Stop showing a connection error notice for a request signature mismatch, which reconnecting rarely fixes.
+- Customizer: Save the Excluded Post Types checkboxes when they change, and open the search overlay in the preview again.
 - Footer: Show the Features link to administrators only.
 - Format numbers in the site's full locale, so Traditional Chinese sites read 萬 instead of 万.
 - Hide the "Use license key" link where it can't be used, such as in Offline Mode.
