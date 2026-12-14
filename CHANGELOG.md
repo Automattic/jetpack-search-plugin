@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
+- Instant Search: Describe the results by their sort order, instead of always as "popular", when the search box is empty. Products sorted by relevance are still shown as popular.
 
 ## [9.0.0] - 2026-12-10
 ### Security
