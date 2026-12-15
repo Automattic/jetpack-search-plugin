@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 - Instant Search: Describe the results by their sort order, instead of always as "popular", when the search box is empty. Products sorted by relevance are still shown as popular.
 
+### Fixed
+- My Jetpack: Keep the "Popular upgrade" label white when other styles change paragraph colors.
+
 ## [9.0.0] - 2026-12-10
 ### Security
 - Classic and Inline Search: Only search post types that are searchable when a search is filtered by post type. [#55997]
