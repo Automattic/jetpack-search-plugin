@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 - Instant Search: Describe the results by their sort order, instead of always as "popular", when the search box is empty. Products sorted by relevance are still shown as popular.
+- My Jetpack: Compare free and paid Social features alongside Jetpack Pro when available.
 
 ### Fixed
 - My Jetpack: Keep the "Popular upgrade" label white when other styles change paragraph colors.
