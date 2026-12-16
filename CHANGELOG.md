@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - My Jetpack: Keep the "Popular upgrade" label white when other styles change paragraph colors.
+- My Jetpack: Show an error with a Reload button when the Overview can't load the site's features.
 
 ## [9.0.0] - 2026-12-10
 ### Security
