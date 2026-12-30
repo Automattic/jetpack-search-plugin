@@ -193,7 +193,7 @@
         'automattic/jetpack-my-jetpack' => array(
             'pretty_version' => '6.25.1-alpha.1798629407',
             'version' => '6.25.1.0-alpha1798629407',
-            'reference' => 'c153d66b7e61cda5ae86f151f7e4a656ac612146',
+            'reference' => '96e0d900fba1066c4f9915942bd561bcf9e0dba5',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-my-jetpack',
             'aliases' => array(),
@@ -238,7 +238,7 @@
         'automattic/jetpack-protect-status' => array(
             'pretty_version' => '0.11.5',
             'version' => '0.11.5.0',
-            'reference' => '993b659f334f242ffabf49efb538241eff3f8768',
+            'reference' => '7b3e493b0d5fdffebd8ae143c4abfc9b518a2bed',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-protect-status',
             'aliases' => array(),
@@ -265,7 +265,7 @@
         'automattic/jetpack-search' => array(
             'pretty_version' => '8.6.3-alpha.1798540321',
             'version' => '8.6.3.0-alpha1798540321',
-            'reference' => 'bc555684d74d58e8e1d34d03ec40dbc125bc32e9',
+            'reference' => '8bef28315d9b50bc8e0774040b78f061e324fcd2',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-search',
             'aliases' => array(),
@@ -299,9 +299,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-sync' => array(
-            'pretty_version' => '5.9.4',
-            'version' => '5.9.4.0',
-            'reference' => 'e9c16570fe55680ec80683bb5ab9427a81b73064',
+            'pretty_version' => '5.9.5-alpha.1798640285',
+            'version' => '5.9.5.0-alpha1798640285',
+            'reference' => '27b0aa1b0cfb5a3d85785e172ac4750e47e5fe8f',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-sync',
             'aliases' => array(),
