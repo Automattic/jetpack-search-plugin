@@ -4,7 +4,7 @@
 	"license": "GPL-2.0-or-later",
 	"type": "wordpress-plugin",
 	"require": {
-		"automattic/jetpack-activity-log": "^0.7.18",
+		"automattic/jetpack-activity-log": "^0.7.19-alpha",
 		"automattic/jetpack-autoloader": "^6.0.5",
 		"automattic/jetpack-composer-plugin": "^5.0.2",
 		"automattic/jetpack-config": "^4.0.2",
